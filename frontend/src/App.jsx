@@ -10,7 +10,7 @@ export default function App() {
   const [result, setResult] = useState("");
 
   useEffect(() => {
-    fetch(`${API_URL}/api/health`)
+    fetch(`${API_URL}/health`)
       .then((r) => r.text())
       .then(setHealth)
       .catch((e) => setHealth(e.message));
